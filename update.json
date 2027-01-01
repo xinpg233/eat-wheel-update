@@ -1,16 +1,16 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.0",
-  "publishedAt": "2027-01-01T21:10:00+08:00",
-  "apkSize": 4839539,
-  "apkSha256": "dead2cde5a411f165b32089e50fc5b85c9487f58373c2c44e6eb7cb1f78ae315",
-  "notes": "顶部「≡ 食堂 ▾」胶囊现在可以点开直接改：选食堂 / 选店铺 / 选菜品哪一步都能手动改结果，不用重转。",
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "publishedAt": "2027-01-01T23:40:00+08:00",
+  "apkSize": 4897239,
+  "apkSha256": "35c9e6c51e60d9d5f06dcb2cf7297221f1e4232a78a294d77ab0d6337856d478",
+  "notes": "接入一食堂「河狸快送」全部 26 家店 / 1368 道菜（含售罄菜），和第二食堂合并：共 60 家店 / 3181 道菜。第一步转盘直接选「食堂 · 楼层」（一食堂 4 个区域 + 第二食堂 3 个区域），店铺、菜品流程不变。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/1xcGKH7dJ1",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.3.0.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.3.0.apk",
-    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v1.3.0.apk",
-    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v1.3.0.apk"
+    "https://aka.doubaocdn.com/s/3bJn3xb0Rm",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.4.0.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.4.0.apk",
+    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v1.4.0.apk",
+    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v1.4.0.apk"
   ],
-  "apkUrl": "apk/eat-wheel-v1.3.0.apk"
+  "apkUrl": "apk/eat-wheel-v1.4.0.apk"
 }
