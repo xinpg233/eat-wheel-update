@@ -1,16 +1,16 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0.0",
-  "publishedAt": "2027-01-02T01:02:17+08:00",
-  "apkSize": 4977585,
-  "apkSha256": "24798b9539301940004515bb441ac41d63bc42b184653c629cd8f3108f4a8d9f",
-  "notes": "升级为「大转盘小决定」形态：官方主转盘「今天吃什么」固定在第一位、可自定义并可一键恢复官方；新增其他转盘列表（新建/编辑/复制/删除/排序）、自定义选项与拖拽排序、批量导入、权重与隐藏权重、不重复抽取、转盘序列（链式/循环/结束，自动或手动确认）、大字结果与复制、主题配色/指针/字号/显示方式、旋转设置、音效震动语音分别开关、历史记录、按转盘独立长期统计、备份导入导出、随机数小工具；模板页暂留空占位。全部扇区文字统一水平朝上。",
+  "versionCode": 8,
+  "versionName": "2.0.1",
+  "publishedAt": "2027-01-02T01:26:54+08:00",
+  "apkSize": 4978021,
+  "apkSha256": "0426b4327c34383954bd939467b22acfeff5a189c8f4ba2d45787e3696cc8927",
+  "notes": "主转盘第一级简化为「一食堂 / 第二食堂」两项，不再细分楼层；选定食堂后直接进入该食堂全部店铺（每轮随机上盘 12 家），再选菜品。旧版按楼层保存的主转盘自动迁移为两个食堂选项，其余功能不变。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/xXnwjMhJCH",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.0.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.0.apk",
-    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v2.0.0.apk",
-    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v2.0.0.apk"
+    "https://aka.doubaocdn.com/s/dwjUVNowiK",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.1.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.1.apk",
+    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v2.0.1.apk",
+    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v2.0.1.apk"
   ],
-  "apkUrl": "apk/eat-wheel-v2.0.0.apk"
+  "apkUrl": "apk/eat-wheel-v2.0.1.apk"
 }
