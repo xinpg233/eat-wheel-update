@@ -1,16 +1,16 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "publishedAt": "2027-01-01T23:40:00+08:00",
-  "apkSize": 4897239,
-  "apkSha256": "35c9e6c51e60d9d5f06dcb2cf7297221f1e4232a78a294d77ab0d6337856d478",
-  "notes": "接入一食堂「河狸快送」全部 26 家店 / 1368 道菜（含售罄菜），和第二食堂合并：共 60 家店 / 3181 道菜。第一步转盘直接选「食堂 · 楼层」（一食堂 4 个区域 + 第二食堂 3 个区域），店铺、菜品流程不变。",
+  "versionCode": 7,
+  "versionName": "2.0.0",
+  "publishedAt": "2027-01-02T01:02:17+08:00",
+  "apkSize": 4977585,
+  "apkSha256": "24798b9539301940004515bb441ac41d63bc42b184653c629cd8f3108f4a8d9f",
+  "notes": "升级为「大转盘小决定」形态：官方主转盘「今天吃什么」固定在第一位、可自定义并可一键恢复官方；新增其他转盘列表（新建/编辑/复制/删除/排序）、自定义选项与拖拽排序、批量导入、权重与隐藏权重、不重复抽取、转盘序列（链式/循环/结束，自动或手动确认）、大字结果与复制、主题配色/指针/字号/显示方式、旋转设置、音效震动语音分别开关、历史记录、按转盘独立长期统计、备份导入导出、随机数小工具；模板页暂留空占位。全部扇区文字统一水平朝上。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/3bJn3xb0Rm",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.4.0.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.4.0.apk",
-    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v1.4.0.apk",
-    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v1.4.0.apk"
+    "https://aka.doubaocdn.com/s/xXnwjMhJCH",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.0.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.0.apk",
+    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v2.0.0.apk",
+    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v2.0.0.apk"
   ],
-  "apkUrl": "apk/eat-wheel-v1.4.0.apk"
+  "apkUrl": "apk/eat-wheel-v2.0.0.apk"
 }
