@@ -1,0 +1,16 @@
+{
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "publishedAt": "2027-01-01T20:30:00+08:00",
+  "apkSize": 4836936,
+  "apkSha256": "7ea1b6733c255af9f9cb2d3d37030fb3e17f7f9397bee888471244eb5ca30342",
+  "notes": "白底简约新界面：彩虹扇区大转盘，三步决定今天吃什么；新增设置页，支持检查更新与应用内更新。",
+  "mirrors": [
+    "https://aka.doubaocdn.com/s/AxjcuKECJq",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.2.0.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v1.2.0.apk",
+    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v1.2.0.apk",
+    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v1.2.0.apk"
+  ],
+  "apkUrl": "apk/eat-wheel-v1.2.0.apk"
+}
