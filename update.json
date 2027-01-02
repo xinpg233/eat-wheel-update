@@ -1,16 +1,16 @@
 {
-  "versionCode": 11,
-  "versionName": "2.2.0",
-  "publishedAt": "2027-01-02T19:26:52+08:00",
-  "apkSize": 4977585,
-  "apkSha256": "4d7a14099f1d13bf2bc2fc8ec345b8884f284f06a12383e53a2fab61e4d74ec1",
-  "notes": "店铺下一级的菜品转盘也改为该店全部菜品一次性全部上盘（不再每轮随机抽 12 道），最多如京元超市 235 道全部上盘；菜品多时文字字号按扇区密度自动缩小并外移排布，尽量保持全部菜名可读。",
+  "versionCode": 12,
+  "versionName": "2.3.0",
+  "publishedAt": "2027-01-02T20:35:00+08:00",
+  "apkSize": 4986153,
+  "apkSha256": "43a3194cc2e395c2c3bacc1fde38981289356851be2c3949410817f18fd3807a",
+  "notes": "新增「一次抽取多份」：自定义转盘可在转盘页点「一次抽 N 份」或编辑页规则里选择 1/2/3/5/10 份，一次旋转抽多份互不相同的结果，结果卡片编号展示，历史/统计/复制/不重复抽取全部适配；修复音效与语音朗读：转动时有嗒嗒声、停下播三连提示音（SoundPool 媒体通道合成，不再依赖系统提示音），设置页开关可直接试听；语音朗读补上 Android 11+ TTS 引擎查询声明并改为异步就绪后自动补播，结果完整读出来。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/DMkaj6grHw",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.2.0.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.2.0.apk",
-    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v2.2.0.apk",
-    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v2.2.0.apk"
+    "https://aka.doubaocdn.com/s/mjHw9zJ0JW",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.3.0.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.3.0.apk",
+    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v2.3.0.apk",
+    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v2.3.0.apk"
   ],
-  "apkUrl": "apk/eat-wheel-v2.2.0.apk"
+  "apkUrl": "apk/eat-wheel-v2.3.0.apk"
 }
