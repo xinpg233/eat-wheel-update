@@ -1,16 +1,16 @@
 {
-  "versionCode": 9,
-  "versionName": "2.0.2",
-  "publishedAt": "2027-01-02T01:37:12+08:00",
-  "apkSize": 4978969,
-  "apkSha256": "aeb8f60587a881140b8473c815e4aa15cf80892f7bb6ef494e1d553467d12fbe",
-  "notes": "选定食堂后的店铺转盘改为该食堂全部店铺一次性全部上盘（一食堂 26 家 / 第二食堂 34 家），不再每轮随机抽 12 家；店铺多时标签分内外两圈交错、店名折成短行，文字仍全部水平朝上。",
+  "versionCode": 10,
+  "versionName": "2.1.0",
+  "publishedAt": "2027-01-02T14:15:13+08:00",
+  "apkSize": 4977753,
+  "apkSha256": "dd56dbc9953f9d4be476b6e1ed078bd89a59b665d2299528e8cd0ae9c766ec42",
+  "notes": "所有转盘的文字改为沿半径方向居中排布：每个扇区的文字都从圆心朝外读、随扇区一起旋转、方向统一不翻转（样式对齐「大转盘」类应用）；店铺转盘 26/34 家店全部上盘时文字也能完整清晰显示。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/VwVWXDUufu",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.2.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.0.2.apk",
-    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v2.0.2.apk",
-    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v2.0.2.apk"
+    "https://aka.doubaocdn.com/s/xEUks2kUr2",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.1.0.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/eat-wheel-update@main/apk/eat-wheel-v2.1.0.apk",
+    "https://raw.githubusercontent.com/xinpg233/eat-wheel-update/main/apk/eat-wheel-v2.1.0.apk",
+    "https://xinpg233.github.io/eat-wheel-update/apk/eat-wheel-v2.1.0.apk"
   ],
-  "apkUrl": "apk/eat-wheel-v2.0.2.apk"
+  "apkUrl": "apk/eat-wheel-v2.1.0.apk"
 }
